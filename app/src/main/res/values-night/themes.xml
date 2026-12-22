@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.GitConflictDemoCyper" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Keep consistent light theme for button color testing. -->
+    </style>
+</resources>

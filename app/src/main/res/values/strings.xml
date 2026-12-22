@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">GitConflictDemo-Cyper</string>
+    <string name="group_title">GitConflictDemo - Group Cyper</string>
+    <string name="status_ready">Collaborative Git Workflow Demo</string>
+    <string name="status_confirmed">Confirm button clicked</string>
+    <string name="status_cancelled">Cancel button clicked</string>
+    <string name="btn_confirm">Confirm</string>
+    <string name="btn_cancel">Cancel</string>
+</resources>
