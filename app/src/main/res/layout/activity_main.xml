@@ -46,8 +46,8 @@
             android:layout_height="wrap_content"
             android:layout_marginEnd="12dp"
             android:layout_weight="1"
-            android:backgroundTint="#6750A4"
-            app:backgroundTint="#6750A4"
+            android:backgroundTint="#F44336"
+            app:backgroundTint="#F44336"
             android:paddingVertical="14dp"
             android:text="@string/btn_confirm"
             android:textColor="@color/white" />
@@ -58,8 +58,8 @@
             android:layout_height="wrap_content"
             android:layout_marginStart="12dp"
             android:layout_weight="1"
-            android:backgroundTint="#6750A4"
-            app:backgroundTint="#6750A4"
+            android:backgroundTint="#F44336"
+            app:backgroundTint="#F44336"
             android:paddingVertical="14dp"
             android:text="@string/btn_cancel"
             android:textColor="@color/white" />
